@@ -4,7 +4,7 @@ Welcome to the hello-world wiki!
 | Hierarchy of repositories        |      Authoritative repo URL      |                        
 | :--- | :--- |
 |ufs-s2s-model |              [https://github.com/ufs-community/ufs-s2s-model](https://github.com/ufs-community/ufs-s2s-model)|
-|fv3atm      |              [https://github.com/NOAA-EMC/fv3atm](https://github.com/NOAA_EMC/fv3atm)|
+|fv3atm      |              [https://github.com/NOAA-EMC/fv3atm](https://github.com/NOAA-EMC/fv3atm)|
 |MOM6        |              [https://github.com/NOAA-EMC/MOM6-interface](https://github.com/NOAA-EMC/MOM6-interface)|
 |CICE5       |              [https://github.com/NOAA-EMC/CICE5](https://github.com/NOAA-EMC/CICE5.git)|
 |FMS         |              [https://github.com/NOAA-EMC/FMS](https://github.com/NOAA-EMC/FMS)|
