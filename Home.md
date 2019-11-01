@@ -1,7 +1,7 @@
 Welcome to the hello-world wiki!
 
 
-| Hierarchy of repositories        |      Authoritative repo URL      |                        
+| Hierarchy of repositories        |      Authoritative URLs      |                        
 | :--- | :--- |
 |ufs-s2s-model |              [https://github.com/ufs-community/ufs-s2s-model](https://github.com/ufs-community/ufs-s2s-model)|
 |fv3atm      |              [https://github.com/NOAA-EMC/fv3atm](https://github.com/NOAA-EMC/fv3atm)|
