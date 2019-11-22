@@ -1,6 +1,6 @@
 
   1. [Turning on debug in compilation](#turning-on-debug-in-compilation)
-  1. [Turning on/off ESMF PET logs](#turning-on/off-ESMF_PET_logs)
+  1. [Turning on or off ESMF PET logs](#turning-on-or-off-ESMF_PET_logs)
   1. [Using ESMF in debug mode](#using-ESMF-in-debug-mode)
  
 ## Turning on debug in compilation
