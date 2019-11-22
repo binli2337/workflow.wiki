@@ -4,7 +4,7 @@
   1. [Using ESMF in debug mode](#using-ESMF-in-debug-mode)
  
 ## Turning on debug in compilation
-If you want to turn on debug options, for each of the components:
+If you want to turn on debug options,
 ```
 For NEMS and FV3:
 In conf/configure.fv3.{machine} in the FLAGS section set: 
