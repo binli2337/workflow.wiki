@@ -18,7 +18,7 @@ For MOM6:
 In MOM6/src/mkmf/templates/{$MACHINE_ID}-intel.mk in the FLAGS section set: 
 DEBUG = Y
 ```
-## Turning on/off ESMF PET logs
+## Turning on or off ESMF PET logs
 In parm/model_configure.IN, ESMF PET logs are turned on automatically. To turn off ESMF PET logs, change
 ```
 print_esmf: .true.
