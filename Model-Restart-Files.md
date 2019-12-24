@@ -58,8 +58,20 @@ For cold start runs, the restart file is:
 ```
 MOM6_IC_TS.nc (T and S only)
 ```
+For warm start runs, the restart files are:
+```
+MOM.res_1.nc
+MOM.res_2.nc
+MOM.res_3.nc
+MOM.res.nc
+```
 ## CICE5 restart files
 For cold start runs, the restart file is:
 ```
 cice5_model_0.25.res_2016100300.nc
+```
+For warm start runs, the restart files are:
+```
+iced.2016-10-04-00000.nc
+ice.restart_file
 ```
