@@ -70,7 +70,7 @@ For cold start runs, the restart file is:
 ```
 cice5_model_0.25.res_2016100300.nc
 ```
-For restart runs after the model has run for one day, the restart files are:
+For restart runs after the model has run for one day from 2016-10-03-00000, the restart files are:
 ```
 iced.2016-10-04-00000.nc
 ice.restart_file
