@@ -1,7 +1,9 @@
+The restart files are located at /scratch1/NCEPDEV/nems/emc.nemspara/RT/FV3-MOM6-CICE5 on Hera. 
+ 
   1. [FV3 restart files](#FV3-restart-files)
   1. [MOM6 restart files](#MOM6-restart-files)
   1. [CICE5 restart files](#CICE5-restart-files)
- The restart files are located at /scratch1/NCEPDEV/nems/emc.nemspara/RT/FV3-MOM6-CICE5 on Hera.
+
 
 ## FV3 restart files
 For cold start runs, the restart files are:
