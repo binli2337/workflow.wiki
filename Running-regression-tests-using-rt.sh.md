@@ -16,17 +16,6 @@
 * $ rt.sh -f -k  (This command will compile and run all 4 test cases and keep the run directory after the run is done.)
 
 ## rt.sh related Files
-rt.sh calls: 
-* detect_machine.sh
-* compile.sh
-* run_test.sh
-* run_tests.sh uses following input files: 
-     * rt.conf
-     * default_vars.sh
-     * \<test-name\>
-     * \<run-setup-name\>
-
-## rt.sh related Files
 * detect_machine.sh: detect and assign machine name, set account (nems is default)
 * compile.sh: build a model using GNUmakefile (make app=*)
 * Run regression test
