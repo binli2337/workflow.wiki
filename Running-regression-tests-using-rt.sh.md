@@ -8,13 +8,12 @@
 - Regression test root directory: DATM-MOM6-CICE5/tests
 
 ## How to run all 4 regression test cases
-* (A quick start guide):
-git clone https://github.com/NOAA-EMC/DATM-MOM6-CICE5 DATM-MOM6-CICE5
-cd DATM-MOM6-CICE5
-git submodule update --init --recursive
-cd tests
-vi rt.sh (The default account to use is nems. Change is needed on line 196 if you cannot use nems account, e.g., ACCNR=marine-cpu
-rt.sh -f -k  (This command will compile and run all 4 test cases and keep the run directory after the run is done.)
+* $ git clone https://github.com/NOAA-EMC/DATM-MOM6-CICE5 DATM-MOM6-CICE5
+* $ cd DATM-MOM6-CICE5
+* $ git submodule update --init --recursive
+* $ cd tests
+* $ vi rt.sh (The default account to use is nems. Change is needed on line 196 if you cannot use nems account, e.g., ACCNR=marine-cpu
+* $ rt.sh -f -k  (This command will compile and run all 4 test cases and keep the run directory after the run is done.)
 
 ## rt.sh related Files
 rt.sh calls: 
